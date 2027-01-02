@@ -1,129 +1,90 @@
 <div align="center">
 
-# ✦ Sanjam Bedi ✦
+# Sanjam Bedi
 
-### Electronics & Computer Engineering · BITS Pilani Dubai
+**Electronics & Computer Engineering, BITS Pilani Dubai (class of 2028)**
 
-`Researcher` · `Builder` · `F1 Nerd` · `ACM BPDC | IEEE WIE`
+I build AI software and research MEMS-based biomedical sensors.
 
-📍 Dubai, UAE · 📧 sanjambedi.05@gmail.com
+[LinkedIn](https://www.linkedin.com/in/sanjam-bedi) · [Email](mailto:sanjambedi.05@gmail.com) · [Qavrin](https://qavrin.vercel.app) · [FlatDetect](https://flatdetect.vercel.app) · Dubai, UAE
 
 </div>
 
 ---
 
-## 🌸 About Me
+- Co-founder of **Qavrin**, an AI e-invoicing platform for UAE compliance
+- Co-author of a 2026 **Physica Scripta** paper on graphene nanodrum mass sensing
+- **SPARKLE research grant** recipient, working on a MEMS-based device for early cancer diagnosis
+- Former intern at **Suntech Business Solutions**, Dubai
 
-- 🎓 B.E. Electronics & Computer Engineering @ BITS Pilani Dubai · Expected July 2028
-- 🔬 **SPARKLE Grant Recipient** — developing a MEMS-based device for early cancer diagnosis
-- 📄 Co-authored in **Physica Scripta (2026)** — inertial imaging on graphene nanodrums, error ≤ 1.82%
-- 🌸 Outreach Coordinator @ IEEE Women in Engineering, BPDC · Marketing Manager @ ACM BPDC
-- 🏎 Currently: deep in F1 lap time data and SQLite queries at 2am
-  
----
+## Selected work
 
+### [Qavrin](https://qavrin.vercel.app)
+E-invoicing platform built for the UAE's Peppol-based rules. It checks invoices against the mandatory PINT AE fields, fills them in from plain-language input, and explains what is missing.<br>
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Groq API` · private repo, live site linked
 
-## 🌸 GitHub Stats
+### [FlatDetect](https://flatdetect.vercel.app)
+Scores how sycophantic an AI reply is from its text alone. Our team of four labelled 6,413 replies from Gemini, Llama and Qwen, then tested whether a detector trained on one model works on the others. It mostly does (about 0.06 macro-F1 lost), but it drops to near chance on Beacon, a human-written benchmark. I built the data collection pipeline and the baseline.<br>
+`Python` `scikit-learn` `XGBoost` `React` · private repo, live demo linked
+
+### [IPL Pressure Players](https://github.com/sanjam3712/rr-pressure-players)
+Ranks cricketers by how they perform when a match is on the line, using a ball-by-ball win-probability model. Built for Rajasthan Royals' SupeRR Selector Season 2. [Open the dashboard](https://sanjam3712.github.io/rr-pressure-players/).<br>
+`Gradient boosting` `Sports analytics` `JavaScript`
+
+### [F1 Telemetry Dashboard](https://github.com/sanjam3712/f1-telemetry-dashboard)
+Pulls real Formula 1 session data, stores it in SQLite, and charts lap times, tyre strategy and speed traces.<br>
+`Python` `FastF1` `Pandas` `Matplotlib` `SQLite`
+
+### [Resume Analyzer](https://github.com/sanjam3712/resume-analyzer)
+Compares a resume PDF with a job description and returns a weighted match score, missing keywords and suggestions. No external APIs.<br>
+`Python` `Flask` `pdfplumber` `JavaScript`
+
+## Research
+
+**Inertial Imaging of Dual Mass Distributions on a Graphene Nanodrum**, *Physica Scripta*, 2026 ([arXiv preprint](https://arxiv.org/abs/2508.02099))<br>
+A model that estimates two separate masses on a nanodrum from shifts in its vibration frequencies, with estimation errors as low as 1.82% and 2.03%.
+
+**MEMS-based cancer diagnostics**, SPARKLE grant, BITS Pilani Dubai, 2025 to present<br>
+Circuit design, prototyping and lab validation with a multidisciplinary team.
+
+## Tools
+
+**Software**<br>
+![Python](https://img.shields.io/badge/Python-f2b8d0?style=flat-square&logo=python&logoColor=7a2d50)
+![TypeScript](https://img.shields.io/badge/TypeScript-e8a0bc?style=flat-square&logo=typescript&logoColor=7a2d50)
+![JavaScript](https://img.shields.io/badge/JavaScript-f2b8d0?style=flat-square&logo=javascript&logoColor=7a2d50)
+![Java](https://img.shields.io/badge/Java-e8a0bc?style=flat-square&logo=openjdk&logoColor=7a2d50)
+![C](https://img.shields.io/badge/C-f2b8d0?style=flat-square&logo=c&logoColor=7a2d50)
+![SQL](https://img.shields.io/badge/SQL-e8a0bc?style=flat-square&logo=postgresql&logoColor=7a2d50)
+
+**AI and web**<br>
+![scikit-learn](https://img.shields.io/badge/scikit--learn-f2b8d0?style=flat-square&logo=scikitlearn&logoColor=7a2d50)
+![Pandas](https://img.shields.io/badge/Pandas-e8a0bc?style=flat-square&logo=pandas&logoColor=7a2d50)
+![Flask](https://img.shields.io/badge/Flask-f2b8d0?style=flat-square&logo=flask&logoColor=7a2d50)
+![Next.js](https://img.shields.io/badge/Next.js-e8a0bc?style=flat-square&logo=nextdotjs&logoColor=7a2d50)
+![React](https://img.shields.io/badge/React-f2b8d0?style=flat-square&logo=react&logoColor=7a2d50)
+
+**Hardware**<br>
+![Arduino](https://img.shields.io/badge/Arduino-f2b8d0?style=flat-square&logo=arduino&logoColor=7a2d50)
+![STM32](https://img.shields.io/badge/STM32-e8a0bc?style=flat-square&logo=stmicroelectronics&logoColor=7a2d50)
+![MATLAB](https://img.shields.io/badge/MATLAB-f2b8d0?style=flat-square&logo=&logoColor=7a2d50)
+![COMSOL](https://img.shields.io/badge/COMSOL-e8a0bc?style=flat-square&logo=&logoColor=7a2d50)
+![Multisim](https://img.shields.io/badge/Multisim-f2b8d0?style=flat-square&logo=&logoColor=7a2d50)
+
+## Leadership
+
+| Role | Organisation | Period |
+|:---|:---|:---|
+| Marketing and Creative Head | E-Cell, BITS Pilani Dubai | Aug 2026 to present |
+| Marketing Manager | ACM, BITS Pilani Dubai | Jun 2026 to present |
+| Outreach Coordinator | IEEE Women in Engineering, BITS Pilani Dubai | Aug 2025 to present |
 
 <div align="center">
+<br>
 
-![](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/0-profile-details.svg)
+![GitHub contribution graph](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/0-profile-details.svg)
 
-![](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/1-repos-per-language.svg)
-![](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/2-most-commit-language.svg)
+![Most used languages by commit](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/2-most-commit-language.svg)
+![GitHub stats](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/3-stats.svg)
 
-![](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/3-stats.svg)
-![](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/4-productive-time.svg)
-
-</div>
-
-
-## 🌸 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-f2b8d0?style=for-the-badge&logo=python&logoColor=7a2d50)
-![C](https://img.shields.io/badge/C-e8a0bc?style=for-the-badge&logo=c&logoColor=7a2d50)
-![Java](https://img.shields.io/badge/Java-f2b8d0?style=for-the-badge&logo=openjdk&logoColor=7a2d50)
-![SQL](https://img.shields.io/badge/SQL-e8a0bc?style=for-the-badge&logo=mysql&logoColor=7a2d50)
-![Arduino](https://img.shields.io/badge/Arduino-f2b8d0?style=for-the-badge&logo=arduino&logoColor=7a2d50)
-![SQLite](https://img.shields.io/badge/SQLite-e8a0bc?style=for-the-badge&logo=sqlite&logoColor=7a2d50)
-![Pandas](https://img.shields.io/badge/Pandas-f2b8d0?style=for-the-badge&logo=pandas&logoColor=7a2d50)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-e8a0bc?style=for-the-badge&logo=python&logoColor=7a2d50)
-
----
-
-## 🌸 Projects
-
-### 🏎 [F1 Telemetry Dashboard](https://github.com/sanjam3712/f1-telemetry-dashboard)
-
-Pulls real F1 race data via the FastF1 API, stores it in a local SQLite database, and generates detailed telemetry charts — lap times, tyre strategies, and speed traces. Works for any driver, race, or season.
-
-> `Python` `FastF1` `Pandas` `Matplotlib` `SQLite`
-
-### 🔬 MEMS Cancer Diagnostic Device
-
-SPARKLE-funded microelectromechanical device for early cancer detection. Contributed to circuit design, prototyping, and biomedical system validation in collaboration with a multidisciplinary team.
-
-> `MEMS` `Circuit Design` `Biomedical Engineering` `Research`
-
-### 📄 [Resume Analyzer](https://github.com/sanjam3712/resume-analyzer)
-
-Built a full-stack resume analysis tool that evaluates resumes against job descriptions using custom keyword matching and scoring logic — no external APIs required. Designed with a Flask backend and a clean HTML/CSS/JS frontend, ready for deployment.
-
-> `Python` `Flask` `HTML` `NLP` `JavaScript`
-
-
-### 🦾 Arduino Robotic Claw
-
-Engineered and programmed an Arduino-based robotic claw integrating servo motors and sensors to enable precise object manipulation through embedded control logic. Built end-to-end at UBC Robotics Club.
-
-> `Arduino` `C` `Embedded Systems` `Servo Motors`
-
-### 🎮 [Python & SQL Game Application](https://github.com/sanjam3712/hand-cricket-python-sql.git)
-
-A database-backed interactive game built with modular programming, featuring user profile management and real-time data storage.
-
-> `Python` `SQL` `OOP` `Modular Design`
-
----
-
-## 🌸 Research & Publications
-
-| | |
-|:---:|:---|
-| 📄 | **Inertial Imaging of Dual Mass Distributions on a Graphene Nanodrum** · *Physica Scripta, 2026* <br> Analytical and computational model for multi-target mass sensing using vibrational frequency shifts. Achieved estimation errors as low as 1.82% and 2.03%. |
-| 🔬 | **MEMS-Based Cancer Diagnostic Systems** · *SPARKLE Research, BITS Pilani Dubai, 2025–Ongoing* <br> Literature review, system integration, and lab-based validation in collaboration with a multidisciplinary team. Potential publication in progress. |
-
----
-
-## 🌸 Leadership & Volunteering
-
-| | Role | Organisation | Period |
-|:---:|:---|:---|:---|
-| 🌸 | Outreach Coordinator | IEEE Women in Engineering, BPDC | Aug 2025 – Present |
-| 💻 | Marketing Manager | ACM, BPDC | Jun 2026 – Present |
-| 🎪 | Marketing Executive | M.A.D Club & E-Cell — Spectrum & E-Summit | Dec 2025 – Present |
-| ⚙️ | Technical Executive | Association of Electronic Engineers, BPDC | Sep 2024 – May 2025 |
-
----
-
-## 🌸 Awards & Honours
-
-🏆 **SPARKLE Research Grant Recipient** · 2025 — Selected to develop MEMS-based biomedical devices for cancer diagnosis.  
-
-🥈 **Technical Excellence Recognition** · University of British Columbia · 2024 — Commended for Arduino robotics system design and debugging.  
-
-🥉 **Finalist** · Interschool Coding Competition · 2023
-
----
-
-## 🌸 Certifications
-
-![](https://img.shields.io/badge/Networking_Basics-Cisco_Networking_Academy-f2b8d0?style=flat-square)
-![](https://img.shields.io/badge/Networking_for_Beginners-freeCodeCamp-e8a0bc?style=flat-square)
-![](https://img.shields.io/badge/Electronics_%26_Communication_Systems-IEEE%2FAoEE-f2b8d0?style=flat-square)
-![](https://img.shields.io/badge/Python_%26_SQL_Development-2023-e8a0bc?style=flat-square)
-
----
-
-<div align="center"
 </div>

@@ -6,8 +6,6 @@
 <p align="center">
 <a href="https://www.linkedin.com/in/sanjam-bedi"><img src="assets/btn-linkedin.png" height="36" alt="LinkedIn"></a>
 <a href="mailto:sanjambedi.05@gmail.com"><img src="assets/btn-email.png" height="36" alt="Email"></a>
-<a href="https://qavrin.vercel.app"><img src="assets/btn-qavrin.png" height="36" alt="Qavrin"></a>
-<a href="https://flatdetect.vercel.app"><img src="assets/btn-flatdetect.png" height="36" alt="FlatDetect"></a>
 <a href="https://arxiv.org/abs/2508.02099"><img src="assets/btn-paper.png" height="36" alt="Research paper"></a>
 </p>
 

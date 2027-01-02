@@ -1,13 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" width="100%" alt="Sanjam Bedi. AI software and MEMS biomedical sensors. Electronics and Computer Engineering, BITS Pilani Dubai.">
-</picture>
+# Hi, I'm Sanjam
 
-<p align="center">
-<a href="https://www.linkedin.com/in/sanjam-bedi"><img src="assets/btn-linkedin.png" height="36" alt="LinkedIn"></a>
-<a href="mailto:sanjambedi.05@gmail.com"><img src="assets/btn-email.png" height="36" alt="Email"></a>
-<a href="https://arxiv.org/abs/2508.02099"><img src="assets/btn-paper.png" height="36" alt="Research paper"></a>
-</p>
+I build AI software and research MEMS-based biomedical sensors. I study Electronics and Computer Engineering at BITS Pilani Dubai.
+
+[LinkedIn](https://www.linkedin.com/in/sanjam-bedi) · [Email](mailto:sanjambedi.05@gmail.com) · [Paper](https://arxiv.org/abs/2508.02099)
 
 - Co-founder of **Qavrin**, an AI e-invoicing platform for UAE compliance
 - Co-author of a 2026 **Physica Scripta** paper on graphene nanodrum mass sensing

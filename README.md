@@ -20,29 +20,31 @@ I build AI software and research MEMS-based biomedical sensors. I study Electron
 <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Groq API</code></p>
 </td>
 <td width="50%" valign="top">
+<img src="assets/aira.png" width="100%" alt="AIRA ranking sample candidates for a backend engineer role">
+<h3>AIRA</h3>
+<p>AI recruitment platform with seven agents covering the hiring pipeline, from reading the job description to sourcing, assessments, interviews and evaluation. A person has to approve each step that reaches a candidate. Working prototype, private repo.</p>
+<p><code>TypeScript</code> <code>Next.js</code> <code>Fastify</code> <code>PostgreSQL</code> <code>Multi-agent</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://flatdetect.vercel.app"><img src="assets/flatdetect.png" width="100%" alt="FlatDetect scoring an AI reply 0.80 and flagging it as sycophantic"></a>
 <h3><a href="https://flatdetect.vercel.app">FlatDetect</a></h3>
 <p>Detects when an AI is just telling you what you want to hear. Our team of four labelled 6,413 replies from Gemini, Llama and Qwen. It loses only about 0.06 macro-F1 on a model it never saw, but drops to near chance on Beacon, a human-written benchmark. I built the data pipeline and baseline.</p>
 <p><code>Python</code> <code>scikit-learn</code> <code>XGBoost</code> <code>React</code></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://sanjam3712.github.io/rr-pressure-players/"><img src="assets/ipl.png" width="100%" alt="Bar chart of the top 15 batters by pressure rating"></a>
 <h3><a href="https://sanjam3712.github.io/rr-pressure-players/">IPL Pressure Players</a></h3>
 <p>Ranks cricketers by how they perform when the match is on the line, using a ball-by-ball win-probability model on 779 matches. Built for Rajasthan Royals' SupeRR Selector Season 2.</p>
 <p><code>Gradient boosting</code> <code>Sports analytics</code> <code>JavaScript</code></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/sanjam3712/resume-analyzer"><img src="assets/resume-analyzer.png" width="100%" alt="Resume match score with matched and missing keywords"></a>
-<h3><a href="https://github.com/sanjam3712/resume-analyzer">Resume Analyzer</a></h3>
-<p>Compares a resume PDF with a job description and returns a weighted match score, missing keywords and specific fixes. No external APIs.</p>
-<p><code>Python</code> <code>Flask</code> <code>pdfplumber</code></p>
-</td>
 </tr>
 </table>
 
-Also: [F1 Telemetry Dashboard](https://github.com/sanjam3712/f1-telemetry-dashboard), which charts lap times, tyre strategy and speed traces from real Formula 1 data.
+Also:
+- [Resume Analyzer](https://github.com/sanjam3712/resume-analyzer) scores a resume PDF against a job description and shows what's missing.
+- [F1 Telemetry Dashboard](https://github.com/sanjam3712/f1-telemetry-dashboard) charts lap times, tyre strategy and speed traces from real Formula 1 data.
 
 ## Research
 

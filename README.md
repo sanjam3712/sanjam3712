@@ -2,7 +2,7 @@
 
 I build AI software and research MEMS-based biomedical sensors. I study Electronics and Computer Engineering at BITS Pilani Dubai.
 
-[LinkedIn](https://www.linkedin.com/in/sanjam-bedi) · [Email](mailto:sanjambedi.05@gmail.com) · [Paper](https://arxiv.org/abs/2508.02099)
+[LinkedIn](https://www.linkedin.com/in/sanjam-bedi) · [Email](mailto:sanjambedi.05@gmail.com) · [Research Paper](https://arxiv.org/abs/2508.02099)
 
 - Co-founder of **Qavrin**, an AI e-invoicing platform for UAE compliance
 - Co-author of a 2026 **Physica Scripta** paper on graphene nanodrum mass sensing

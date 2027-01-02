@@ -82,6 +82,8 @@ Circuit design, prototyping and lab validation with a multidisciplinary team.
 <div align="center">
 <br>
 
+![GitHub contribution graph](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/0-profile-details.svg)
+
 ![Most used languages by commit](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/2-most-commit-language.svg)
 ![GitHub stats](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/3-stats.svg)
 

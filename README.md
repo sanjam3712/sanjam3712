@@ -1,16 +1,15 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" width="100%" alt="Sanjam Bedi. AI software and MEMS biomedical sensors. Electronics and Computer Engineering, BITS Pilani Dubai.">
+</picture>
 
-# Sanjam Bedi
-
-**Electronics & Computer Engineering, BITS Pilani Dubai (class of 2028)**
-
-I build AI software and research MEMS-based biomedical sensors.
-
-[LinkedIn](https://www.linkedin.com/in/sanjam-bedi) · [Email](mailto:sanjambedi.05@gmail.com) · [Qavrin](https://qavrin.vercel.app) · [FlatDetect](https://flatdetect.vercel.app) · Dubai, UAE
-
-</div>
-
----
+<p align="center">
+<a href="https://www.linkedin.com/in/sanjam-bedi"><img src="assets/btn-linkedin.png" height="36" alt="LinkedIn"></a>
+<a href="mailto:sanjambedi.05@gmail.com"><img src="assets/btn-email.png" height="36" alt="Email"></a>
+<a href="https://qavrin.vercel.app"><img src="assets/btn-qavrin.png" height="36" alt="Qavrin"></a>
+<a href="https://flatdetect.vercel.app"><img src="assets/btn-flatdetect.png" height="36" alt="FlatDetect"></a>
+<a href="https://arxiv.org/abs/2508.02099"><img src="assets/btn-paper.png" height="36" alt="Research paper"></a>
+</p>
 
 - Co-founder of **Qavrin**, an AI e-invoicing platform for UAE compliance
 - Co-author of a 2026 **Physica Scripta** paper on graphene nanodrum mass sensing
@@ -19,25 +18,38 @@ I build AI software and research MEMS-based biomedical sensors.
 
 ## Selected work
 
-### [Qavrin](https://qavrin.vercel.app)
-E-invoicing platform built for the UAE's Peppol-based rules. It checks invoices against the mandatory PINT AE fields, fills them in from plain-language input, and explains what is missing.<br>
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Groq API` · private repo, live site linked
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://qavrin.vercel.app"><img src="assets/qavrin.png" width="100%" alt="Qavrin wordmark"></a>
+<h3><a href="https://qavrin.vercel.app">Qavrin</a></h3>
+<p>AI e-invoicing platform for the UAE's Peppol-based rules. It checks invoices against the mandatory PINT AE fields, fills them in from plain language, and explains what is missing.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Groq API</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://flatdetect.vercel.app"><img src="assets/flatdetect.png" width="100%" alt="FlatDetect scoring an AI reply 0.80 and flagging it as sycophantic"></a>
+<h3><a href="https://flatdetect.vercel.app">FlatDetect</a></h3>
+<p>Detects when an AI is just telling you what you want to hear. Our team of four labelled 6,413 replies from Gemini, Llama and Qwen. It loses only about 0.06 macro-F1 on a model it never saw, but drops to near chance on Beacon, a human-written benchmark. I built the data pipeline and baseline.</p>
+<p><code>Python</code> <code>scikit-learn</code> <code>XGBoost</code> <code>React</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sanjam3712.github.io/rr-pressure-players/"><img src="assets/ipl.png" width="100%" alt="Bar chart of the top 15 batters by pressure rating"></a>
+<h3><a href="https://sanjam3712.github.io/rr-pressure-players/">IPL Pressure Players</a></h3>
+<p>Ranks cricketers by how they perform when the match is on the line, using a ball-by-ball win-probability model on 779 matches. Built for Rajasthan Royals' SupeRR Selector Season 2.</p>
+<p><code>Gradient boosting</code> <code>Sports analytics</code> <code>JavaScript</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sanjam3712/resume-analyzer"><img src="assets/resume-analyzer.png" width="100%" alt="Resume match score with matched and missing keywords"></a>
+<h3><a href="https://github.com/sanjam3712/resume-analyzer">Resume Analyzer</a></h3>
+<p>Compares a resume PDF with a job description and returns a weighted match score, missing keywords and specific fixes. No external APIs.</p>
+<p><code>Python</code> <code>Flask</code> <code>pdfplumber</code></p>
+</td>
+</tr>
+</table>
 
-### [FlatDetect](https://flatdetect.vercel.app)
-Scores how sycophantic an AI reply is from its text alone. Our team of four labelled 6,413 replies from Gemini, Llama and Qwen, then tested whether a detector trained on one model works on the others. It mostly does (about 0.06 macro-F1 lost), but it drops to near chance on Beacon, a human-written benchmark. I built the data collection pipeline and the baseline.<br>
-`Python` `scikit-learn` `XGBoost` `React` · private repo, live demo linked
-
-### [IPL Pressure Players](https://github.com/sanjam3712/rr-pressure-players)
-Ranks cricketers by how they perform when a match is on the line, using a ball-by-ball win-probability model. Built for Rajasthan Royals' SupeRR Selector Season 2. [Open the dashboard](https://sanjam3712.github.io/rr-pressure-players/).<br>
-`Gradient boosting` `Sports analytics` `JavaScript`
-
-### [F1 Telemetry Dashboard](https://github.com/sanjam3712/f1-telemetry-dashboard)
-Pulls real Formula 1 session data, stores it in SQLite, and charts lap times, tyre strategy and speed traces.<br>
-`Python` `FastF1` `Pandas` `Matplotlib` `SQLite`
-
-### [Resume Analyzer](https://github.com/sanjam3712/resume-analyzer)
-Compares a resume PDF with a job description and returns a weighted match score, missing keywords and suggestions. No external APIs.<br>
-`Python` `Flask` `pdfplumber` `JavaScript`
+Also: [F1 Telemetry Dashboard](https://github.com/sanjam3712/f1-telemetry-dashboard), which charts lap times, tyre strategy and speed traces from real Formula 1 data.
 
 ## Research
 
@@ -85,6 +97,5 @@ Circuit design, prototyping and lab validation with a multidisciplinary team.
 ![GitHub contribution graph](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/0-profile-details.svg)
 
 ![Most used languages by commit](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/2-most-commit-language.svg)
-![GitHub stats](https://raw.githubusercontent.com/sanjam3712/sanjam3712/main/profile-summary-card-output/rose_pine/3-stats.svg)
 
 </div>
